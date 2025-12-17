@@ -66,13 +66,13 @@ func main() {
 
 	// Shorten and UnShorten example
 	// 示例：生成短链接并还原长链接
-	sid1, _ := service.storage.Shorten("https://example.com")
+	sid1, _ := service.storage.Shorten("https://example1.com")
 	url1, _ := service.storage.UnShorten(sid1)
 
-	sid2, _ := service.storage.Shorten("https://example.com")
+	sid2, _ := service.storage.Shorten("https://example2.com")
 	url2, _ := service.storage.UnShorten(sid2)
 
-	sid3, _ := service.storage.Shorten("https://example.com")
+	sid3, _ := service.storage.Shorten("https://example3.com")
 	url3, _ := service.storage.UnShorten(sid3)
 
 	fmt.Println("短链接:", sid1, sid2, sid3)
